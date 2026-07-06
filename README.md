@@ -39,4 +39,19 @@ A smart number analysis tool that determines whether a number is even or odd and
 
 ---
 
-✨ These beginner-friendly projects help build a strong foundation in Python programming, covering core concepts like functions, conditions, loops, and basic algorithms.
+### Mini **ATM Project (Python CLI)**
+
+This project is a simple command-line based ATM simulation built using Python. It allows a user to securely log in using a PIN and perform basic banking operations such as checking balance, depositing money, and withdrawing funds.
+
+The system starts with PIN authentication to ensure secure access. After successful login, users can navigate through a menu-driven interface to perform transactions. The program handles balance updates dynamically and includes validation for insufficient funds during withdrawals.
+
+Key features include:
+
+* PIN-based user authentication
+* Balance checking functionality
+* Deposit and withdrawal operations
+* Input-based transaction handling
+* Menu-driven interface using loops and conditionals
+
+This project demonstrates the use of core Python concepts such as functions, loops, conditional statements, and user input handling. It is designed as a beginner-friendly project to understand how basic banking logic can be implemented in a real-world scenario.
+
