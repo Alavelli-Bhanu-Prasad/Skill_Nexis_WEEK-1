@@ -1,4 +1,4 @@
-## 🚀 Mini Python Projects Collection
+## Python Assignments Week1
 
 ### 🌡️ Temperature Converter
 
